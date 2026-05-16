@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Kumbara-Kala",
+    "slug": "kumbara-kala",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#C1440E"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#C1440E"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Curd Pot",
+      "category": "Pots",
+      "emoji": "🏺",
+      "color": "#8B4513",
+      "healthBenefit": "Maintains natural pH balance of curd",
+      "description": "Traditional clay curd pot keeps curd cool and probiotic-rich without refrigeration. Used for centuries in South Indian households.",
+      "scienceFact": "Clay is porous — allows micro-aeration which keeps curd fresh longer and enriches it with minerals like calcium and magnesium.",
+      "artisanId": "1"
+    },
+    {
+      "id": "2",
+      "name": "Water Pot",
+      "category": "Pots",
+      "emoji": "🪔",
+      "color": "#A0522D",
+      "healthBenefit": "Naturally cools and alkalizes drinking water",
+      "description": "Clay water pots naturally purify water through micro-filtration. The mineral ions from clay improve water taste and health.",
+      "scienceFact": "Clay contains natural minerals that increase water pH to 7.5–8, making it slightly alkaline — beneficial for digestion and immunity.",
+      "artisanId": "2"
+    },
+    {
+      "id": "3",
+      "name": "Flower Pot",
+      "category": "Pots",
+      "emoji": "🌺",
+      "color": "#CD853F",
+      "healthBenefit": "Improves indoor air quality for plants",
+      "description": "Handcrafted clay flower pots breathe naturally, preventing root rot and over-watering — ideal for indoor and outdoor plants.",
+      "scienceFact": "Clay pots regulate soil moisture through evaporation, keeping roots at the optimal temperature for plant health.",
+      "artisanId": "1"
+    },
+    {
+      "id": "4",
+      "name": "Diya Lamp",
+      "category": "Lamps",
+      "emoji": "🕯️",
+      "color": "#D4A843",
+      "healthBenefit": "Creates calming, warm ambience",
+      "description": "Traditional clay diya lamps have been used in Indian ceremonies for thousands of years. Burning sesame oil in a clay diya is medically proven to purify air.",
+      "scienceFact": "Burning ghee or sesame oil in clay diyas releases beneficial fatty acids that act as natural air purifiers and mosquito repellents.",
+      "artisanId": "3"
+    },
+    {
+      "id": "5",
+      "name": "Garden Lamp",
+      "category": "Lamps",
+      "emoji": "🏮",
+      "color": "#B8860B",
+      "healthBenefit": "Eco-friendly, zero carbon footprint",
+      "description": "Handmade clay garden lamps add a rustic, elegant glow to outdoor spaces. Fully biodegradable and eco-friendly.",
+      "scienceFact": "Clay is one of Earth's most sustainable materials — it is 100% natural, recyclable, and returns to soil without any toxins.",
+      "artisanId": "3"
+    },
+    {
+      "id": "6",
+      "name": "Festival Lamp",
+      "category": "Lamps",
+      "emoji": "✨",
+      "color": "#DAA520",
+      "healthBenefit": "Boosts mood and spiritual well-being",
+      "description": "Ornate festival clay lamps crafted with traditional motifs. Perfect for Diwali, Puja, and home décor.",
+      "scienceFact": "Soft warm light from clay lamps reduces cortisol (stress hormone) and promotes melatonin production for better sleep.",
+      "artisanId": "2"
+    },
+    {
+      "id": "7",
+      "name": "Clay Kadai",
+      "category": "Utensils",
+      "emoji": "🍲",
+      "color": "#6B4423",
+      "healthBenefit": "Retains 100% natural nutrients in food",
+      "description": "Clay kadai slow-cooks food evenly, preserving all vitamins and minerals lost in metal cookware. The steam circulates naturally.",
+      "scienceFact": "Studies show clay cookware retains up to 100% of nutrients vs. 87% in pressure cookers and 70% in aluminium pans.",
+      "artisanId": "1"
+    },
+    {
+      "id": "8",
+      "name": "Rice Bowl",
+      "category": "Utensils",
+      "emoji": "🥣",
+      "color": "#8B6914",
+      "healthBenefit": "Adds natural minerals to every meal",
+      "description": "Traditional clay rice bowls add a subtle earthy flavour and minerals to rice and curries. Used across Karnataka, Tamil Nadu, and Kerala.",
+      "scienceFact": "Clay leaches natural minerals including iron, calcium, and phosphorus into food — helping combat mineral deficiency.",
+      "artisanId": "2"
+    },
+    {
+      "id": "9",
+      "name": "Spice Box",
+      "category": "Utensils",
+      "emoji": "🫙",
+      "color": "#7B3F00",
+      "healthBenefit": "Keeps spices fresh and potency intact",
+      "description": "Clay spice boxes maintain the ideal humidity and temperature for spice storage. No plastic taste, no leaching chemicals.",
+      "scienceFact": "Clay's micro-porous structure allows ideal humidity control — extending spice shelf life by up to 3x compared to plastic containers.",
+      "artisanId": "3"
+    }
+  ],
+  "artisans": [
+    {
+      "id": "1",
+      "name": "Ramaiah M.",
+      "village": "Channapatna, Karnataka",
+      "phone": "+91 9876543210",
+      "emoji": "👨‍🎨",
+      "heritage": "35 years of traditional pottery. Ramaiah learned the craft from his father at age 8 and has trained over 50 young artisans in the village.",
+      "quote": "Clay is not just a material — it is our ancestor's gift to future generations.",
+      "speciality": "Curd Pots & Cooking Utensils",
+      "productIds": ["1", "3", "7"]
+    },
+    {
+      "id": "2",
+      "name": "Lakshmi Devi",
+      "village": "Bidar, Karnataka",
+      "phone": "+91 9845678901",
+      "emoji": "👩‍🎨",
+      "heritage": "Award-winning potter and Padma Shri nominee. Lakshmi specialises in water storage pots that won the national handicraft award in 2019.",
+      "quote": "Every pot I shape carries the prayers of my village and the wisdom of clay.",
+      "speciality": "Water Pots & Lamps",
+      "productIds": ["2", "6", "8"]
+    },
+    {
+      "id": "3",
+      "name": "Krishnappa T.",
+      "village": "Dharwad, Karnataka",
+      "phone": "+91 9812345678",
+      "emoji": "👴",
+      "heritage": "Third-generation potter with 40 years of experience. Known for his intricate festival lamp designs inspired by Hoysala temple architecture.",
+      "quote": "When I touch the clay, I feel connected to every potter who came before me.",
+      "speciality": "Decorative Lamps & Spice Boxes",
+      "productIds": ["4", "5", "9"]
+    }
+  ],
+  "categories": ["All", "Pots", "Lamps", "Utensils"]
+}
